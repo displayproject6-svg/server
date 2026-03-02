@@ -1,0 +1,11 @@
+# Plant Disease Detector API - Railway Deployment
+# Requires Python 3.9–3.12
+
+firebase-admin>=6.4.0
+flask>=3.0.0
+gunicorn>=21.0.0
+inference-sdk>=0.64.0
+Pillow>=10.0.0
+reportlab>=4.0.0
+requests>=2.31.0
+supabase>=2.0.0
